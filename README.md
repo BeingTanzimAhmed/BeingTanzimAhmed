@@ -118,8 +118,8 @@ To become a **Data Engineer / Data Scientist** who can build **data pipelines, a
 ## 📫 Connect With Me
 
 GitHub: https://github.com/BeingTanzimAhmed
-LinkedIn: Add your LinkedIn profile
-Email: Add your email
+LinkedIn: www.linkedin.com/in/beingtanzimahmed
+Email: tanzimahmed.2000@yahoo.com
 
 ---
 
