@@ -1,16 +1,127 @@
-## Hi there 👋
+# 👋 Hi, I'm Md Tanzim Ahmed
 
-<!--
-**BeingTanzimAhmed/BeingTanzimAhmed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring **Data Engineer | Data Analyst | Data Scientist**
 
-Here are some ideas to get you started:
+I am passionate about working with **data, analytics, and scalable data systems**.
+Currently building strong foundations in **Python, SQL, and Data Analysis** while exploring **data pipelines, machine learning, and real-world datasets**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My goal is to turn raw data into **meaningful insights and scalable data solutions**.
+
+---
+
+## 🚀 Current Focus
+
+* Learning **Data Engineering fundamentals**
+* Practicing **Data Analysis using Python & Pandas**
+* Exploring **Machine Learning concepts**
+* Building real-world **data projects**
+* Improving **problem-solving skills with Python**
+
+---
+
+## 🧰 Tech Stack
+
+### Programming
+
+* Python
+* SQL (Learning)
+
+### Data Analysis
+
+* Pandas
+* NumPy
+* Matplotlib
+
+### Data Science
+
+* Data Cleaning
+* Exploratory Data Analysis (EDA)
+* Feature Understanding
+
+### Databases
+
+* MySQL
+* PostgreSQL (Learning)
+
+### Tools
+
+* Git
+* GitHub
+* Jupyter Notebook
+* VS Code
+* Excel
+
+---
+
+## 📊 Featured Projects
+
+### 📊 IPL Decision Pressure Analysis
+
+A sports analytics project analyzing **decision-making pressure in IPL matches** using Python.
+
+Skills used:
+
+* Data Analysis
+* Pandas
+* Data Visualization
+
+Repository
+https://github.com/BeingTanzimAhmed/IPL-Decision-Pressure-Analysis
+
+---
+
+### 🧠 Python Core to Advanced
+
+Structured Python learning repository covering concepts from **basic syntax to advanced programming topics**.
+
+Skills used:
+
+* Python programming
+* Data structures
+* Logic building
+
+Repository
+https://github.com/BeingTanzimAhmed/python-core-to-advanced
+
+---
+
+### 🛠 Python Mini Projects
+
+A collection of practical Python projects created to strengthen **coding logic and problem-solving skills**.
+
+Skills used:
+
+* Python scripting
+* Real-world mini applications
+
+Repository
+https://github.com/BeingTanzimAhmed/python-mini-projects
+
+---
+
+## 📚 Currently Learning
+
+* Advanced SQL
+* Data Engineering Pipelines
+* Machine Learning Fundamentals
+* Data Warehousing
+* Cloud Basics (AWS)
+
+---
+
+## 📈 Career Goal
+
+To become a **Data Engineer / Data Scientist** who can build **data pipelines, analyze large datasets, and develop intelligent data-driven solutions**.
+
+---
+
+## 📫 Connect With Me
+
+GitHub: https://github.com/BeingTanzimAhmed
+LinkedIn: Add your LinkedIn profile
+Email: Add your email
+
+---
+
+⭐ Consistently building projects and improving my data skills.
+
