@@ -97,6 +97,16 @@ https://github.com/BeingTanzimAhmed/python-mini-projects
 
 ---
 
+### 🤖 Face Recognition Web App (Flask)
+- Built real-time face recognition system using OpenCV  
+- Developed web app using Flask  
+- Integrated computer vision with web interface  
+
+🔗 Project Link:  
+https://github.com/BeingTanzimAhmed/Face-Recognition-Flask
+
+---
+
 ## 📚 Currently Learning
 
 * Advanced SQL
