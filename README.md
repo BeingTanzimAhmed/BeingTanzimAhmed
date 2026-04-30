@@ -55,18 +55,16 @@ My goal is to turn raw data into **meaningful insights and scalable data solutio
 
 ## 📊 Featured Projects
 
-### 📊 IPL Decision Pressure Analysis
+### 📊 Data Analysis Projects
 
-A sports analytics project analyzing **decision-making pressure in IPL matches** using Python.
+### 🍽️ Zomato Data Analysis (EDA)
+- Performed Exploratory Data Analysis on 9,000+ restaurant records  
+- Identified trends in ratings, cuisines, and online delivery  
+- Found India dominates dataset (~94%)  
+- Most restaurants fall in average rating range (2.5–3.5)  
 
-Skills used:
-
-* Data Analysis
-* Pandas
-* Data Visualization
-
-Repository
-https://github.com/BeingTanzimAhmed/IPL-Decision-Pressure-Analysis
+🔗 Project Link:  
+https://github.com/BeingTanzimAhmed/Zomato-Data-Analysis
 
 ---
 
